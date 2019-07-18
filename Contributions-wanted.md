@@ -36,5 +36,7 @@ The most important things needed at this stage, beyond work on the language core
 
 If you have a feature request, or a proposal, please describe it here (or make a new page, if it's large). Since we don't have that many people working on Idris 2 at the moment (it's about half a full time person, plus various others in their spare time) there's no guarantee that anyone will be able to work on it, but perhaps someone will be inspired!
 
-* Example request
-  + It would be nice if Idris could do [[this exciting new thing|ExcitingNewFeature]]
+* Selective imports, i.e. ability to import only some things from a module by writing `import Foo (foo, Foo(..), interface FooLike)`
+  + Specifically, we could [replicate what Purescript does](https://github.com/purescript/documentation/blob/master/language/Modules.md). Having `hiding` and `as` seems nifty too.
+
+
