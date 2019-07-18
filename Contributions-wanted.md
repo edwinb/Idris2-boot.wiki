@@ -1,0 +1,40 @@
+# Contributing to Idris
+
+Contributions are welcome! This page lists some of the most important missing features, and is a good place to add feature requests and proposals. If you're interested in helping with any of these, please get in touch! A good place to ask in the first instance is via the [mailing list](mailto:idris-lang@googlegroups.com).
+
+## Most important missing features
+
+The most important things needed at this stage, beyond work on the language core, are (in no particular order):
+
+* CI integration.
+* Documentation string support (at the REPL and IDE mode).
+* Generating HTML documentation from documentation strings (and possibly other
+  formations)
+* A better REPL, including:
+  - `it` and `:let`
+  - readline and tab completion
+  - `:search` and `:apropos`
+  - help commands
+  - code colouring
+* IDE mode improvements
+  - Syntax highlighting support for output 
+  - Several functions from the version 1 IDE protocol are not yet implemented,
+    and I haven't confirmed it works in everything.
+  - (Not really part of Idris 2, but an editing mode for vim would be lovely!)
+* Some parts of the Idris 1 Prelude are not yet implemented and should be
+  added to base/
+* Partial evaluation, especially for specialisation of interface 
+  implementations.
+* The lexer and parser are quite slow, new and faster versions with better
+  errors would be good.
+  - In particular, large sections commented out with {- -} can take a while
+    to lex!
+* An alternative, high performance, back end. OCaml seems worth a try.
+* JS and Node back ends would be nice.
+
+## Feature requests
+
+If you have a feature request, or a proposal, please describe it here (or make a new page, if it's large). Since we don't have that many people working on Idris 2 at the moment (it's about half a full time person, plus various others in their spare time) there's no guarantee that anyone will be able to work on it, but perhaps someone will be inspired!
+
+* Example request
+  + It would be nice if Idris could do [[this exciting new thing|ExcitingNewFeature]]
