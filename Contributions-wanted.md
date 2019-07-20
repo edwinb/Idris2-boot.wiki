@@ -40,4 +40,8 @@ If you have a feature request, or a proposal, please describe it here (or make a
   + Specifically, we could [replicate what Purescript does](https://github.com/purescript/documentation/blob/master/language/Modules.md). Having `hiding` and `as` seems nifty too.
 * Much more modularity, so a lot of features can be split off as separate modules in separate projects.
   + For instance, the backends and languages that work through the FFI could be done this way, and maybe even the Idris language itself, with it being easier to have other dependantly typed languages that use TTImp and the backend system, making Idris more of an ecosystem than just a language.
+  + Having the repl also be separate would be useful as well.
+* Making Idris completely self hosting.
+* Getting rid of the C dependancies, and the requirement for a POSIX enviornment.
+
 
