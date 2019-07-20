@@ -38,5 +38,6 @@ If you have a feature request, or a proposal, please describe it here (or make a
 
 * Selective imports, i.e. ability to import only some things from a module by writing `import Foo (foo, Foo(..), interface FooLike)`
   + Specifically, we could [replicate what Purescript does](https://github.com/purescript/documentation/blob/master/language/Modules.md). Having `hiding` and `as` seems nifty too.
-
+* Much more modularity, so a lot of features can be split off as separate modules in separate projects.
+  + For instance, the backends and languages that work through the FFI could be done this way, and maybe even the Idris language itself, with it being easier to have other dependantly typed languages that use TTImp and the backend system, making Idris more of an ecosystem than just a language.
 
