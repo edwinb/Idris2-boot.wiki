@@ -44,4 +44,3 @@ If you have a feature request, or a proposal, please describe it here (or make a
 * Making Idris completely self hosting.
 * Getting rid of the C dependancies, and the requirement for a POSIX enviornment.
 
-
