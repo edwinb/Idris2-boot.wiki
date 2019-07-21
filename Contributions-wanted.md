@@ -44,3 +44,4 @@ If you have a feature request, or a proposal, please describe it here (or make a
 * Making Idris completely self hosting.
 * Getting rid of the C dependancies, and the requirement for a POSIX enviornment.
   + This would not only make working on Idris in Windows easier, it could make it much easier to implement say Idris in the browser, Idris on a phone operating system, or Idris .Net.
+* Have %default total be the default behaviour, and allow for the main method to be total for ongoing programs as well, maybe by allowoing for a main with a parameter that takes in something like Fuel.
