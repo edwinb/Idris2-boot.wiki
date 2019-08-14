@@ -48,3 +48,4 @@ If you have a feature request, or a proposal, please describe it here (or make a
   + [edwinb] Once I've done a bit more work on the coverage checker, I'm going to make %default covering the default behaviour. I'm not going to go as far as %default total, though, for the same reason I didn't in Idris 1: That is, while I think this is desirable (indeed, required) in a theorem prover, we're not quite ready for it yet in a programming language.
 * Generalize `auto` implicits to use custom tactics, a-la [this Agda proposal](https://github.com/agda/agda/issues/3423).
 * A facility to generalize Nat(like) optimization to arbitrary user datatypes, e.g. [Bi{p|n|z}](https://github.com/sbp/idris-bi/blob/master/src/Data/Bi.idr) to Integers, and [BizMod2](https://github.com/sbp/idris-bi/blob/master/src/Data/BizMod2.idr) to fixed-size machine words.
+* Ability to/documentation on proving totality.
