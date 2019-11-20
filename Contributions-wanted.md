@@ -49,3 +49,23 @@ If you have a feature request, or a proposal, please describe it here (or make a
 * Generalize `auto` implicits to use custom tactics, a-la [this Agda proposal](https://github.com/agda/agda/issues/3423).
 * A facility to generalize Nat(like) optimization to arbitrary user datatypes, e.g. [Bi{p|n|z}](https://github.com/sbp/idris-bi/blob/master/src/Data/Bi.idr) to Integers, and [BizMod2](https://github.com/sbp/idris-bi/blob/master/src/Data/BizMod2.idr) to fixed-size machine words.
 * Ability to/documentation on proving totality.
+* Make local definitions from `let` appear in the context of a hole, for example in the following:
+  ```
+  Foo : Nat -> Nat
+  Foo n = let k : Nat
+              k = n + n in ?hole
+    where
+      succ : Nat -> Nat
+      succ x = S x
+  ``` 
+  We will see this information displayed in a hole:
+  ```
+  Main> :t hole
+     n : Nat
+     k : Nat
+  -------------------------------------
+  hole : Nat
+  ```
+  Rationale: I think the current behaviour is because `let` binding (with type ascriptions) is synonymous with `where` clauses. However, in practice `let` definitions seem to be more like intermediate values we construct in order to define the result, whereas `where` clauses seem to be more like context-aware top-level functions.
+  
+  If we would still like to keep `let` and `where` identical, then we should consider making local definitions from **both** appear in holes.
