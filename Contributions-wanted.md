@@ -69,3 +69,20 @@ If you have a feature request, or a proposal, please describe it here (or make a
   Rationale: I think the current behaviour is because `let` binding (with type ascriptions) is synonymous with `where` clauses. However, in practice `let` definitions seem to be more like intermediate values we construct in order to define the result, whereas `where` clauses seem to be more like context-aware top-level functions.
   
   If we would still like to keep `let` and `where` identical, then we should consider making local definitions from **both** appear in holes.
+
+  **Extension**: Since simply displaying every let-bound identifier variable might clutter the hole, IDEs should make it possible to hide the let-bound identifiers, e.g.:
+  ```
+  Main> :t hole
+     n : Nat
+     [+] ...   
+  -------------------------------------
+  hole : Nat
+  ```
+  and when the user clicks/expands [+]:
+  ```
+  Main> :t hole
+     n : Nat
+     [-] k : Nat   
+  -------------------------------------
+  hole : Nat
+  ```
