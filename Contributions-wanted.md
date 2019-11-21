@@ -29,7 +29,7 @@ The most important things needed at this stage, beyond work on the language core
   errors would be good.
   - In particular, large sections commented out with {- -} can take a while
     to lex!
-* An alternative, high performance, back end. OCaml seems worth a try.
+* An alternative, high performance, back end. OCaml seems worth a try. Or maybe [GRIN](https://grin-compiler.github.io/)
 * JS and Node back ends would be nice.
 
 ## Feature requests
