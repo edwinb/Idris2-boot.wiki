@@ -86,3 +86,4 @@ If you have a feature request, or a proposal, please describe it here (or make a
   -------------------------------------
   hole : Nat
   ```
+* Consider adjusting the QTT part of the core type theory to something that also tracks usage in types. This could possibly open up optimisations during typechecking, e.g. a half-formed idea of how this would go is as follows: if we know that a type variable is not used at all (neither in terms nor in types) we can stop tracking it completely. There's an outline of a type theory like this [in this short abstract of Abel's](http://www.cse.chalmers.se/~abela/types18.pdf).
