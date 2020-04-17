@@ -18,6 +18,7 @@ The most important things needed at this stage, beyond work on the language core
   - code colouring
 * IDE mode improvements
   - Syntax highlighting support for output 
+  - "Go to definition" support
   - Several functions from the version 1 IDE protocol are not yet implemented,
     and I haven't confirmed it works in everything.
   - (Not really part of Idris 2, but an editing mode for vim would be lovely!)
