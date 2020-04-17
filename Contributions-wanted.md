@@ -17,8 +17,7 @@ The most important things needed at this stage, beyond work on the language core
   - help commands
   - code colouring
 * IDE mode improvements
-  - Syntax highlighting support for output 
-  - "Go to definition" support
+  - Syntax highlighting support for output
   - Several functions from the version 1 IDE protocol are not yet implemented,
     and I haven't confirmed it works in everything.
   - (Not really part of Idris 2, but an editing mode for vim would be lovely!)
@@ -91,3 +90,4 @@ If you have a feature request, or a proposal, please describe it here (or make a
 * Rust backend that translates linearity on the Idris side to affinity/ownership/lifetimes on the Rust side.
 * Function extensionality
 * Permit using the `default` keyword as an identifier, e.g. for the function name in a `Default` interface like [this one](https://github.com/idris-lang/Idris-dev/blob/0417c53fb6b91fc0692245f269b98a3bd4820136/libs/effects/Effect/Default.idr#L7-L8).
+* Support for "Go to definition" in the IDE mode
