@@ -89,5 +89,6 @@ If you have a feature request, or a proposal, please describe it here (or make a
 * Consider adjusting the QTT part of the core type theory to something that also tracks usage in types. This could possibly open up optimisations during typechecking, e.g. a half-formed idea of how this would go is as follows: if we know that a type variable is not used at all (neither in terms nor in types) we can stop tracking it completely. There's an outline of a type theory like this [in this short abstract of Abel's](http://www.cse.chalmers.se/~abela/types18.pdf).
 * Rust backend that translates linearity on the Idris side to affinity/ownership/lifetimes on the Rust side.
 * Function extensionality
-* Permit using the `default` keyword as an identifier, e.g. for the function name in a `Default` interface like [this one](https://github.com/idris-lang/Idris-dev/blob/0417c53fb6b91fc0692245f269b98a3bd4820136/libs/effects/Effect/Default.idr#L7-L8).
+  + This requires quite big changes to underlying type theory, making it into something like [OTT](http://strictlypositive.org/ott.pdf).
+* Permit using the `default` keyword as an identifier, e.g. for the function name in a `Default` interface like [this one](https://github.com/idris-lang/Idris-dev/blob/master/libs/effects/Effect/Default.idr#L7-L8).
 * Support for "Go to definition" in the IDE mode
