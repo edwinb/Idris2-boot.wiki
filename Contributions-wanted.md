@@ -93,3 +93,4 @@ If you have a feature request, or a proposal, please describe it here (or make a
 * Permit using the `default` keyword as an identifier, e.g. for the function name in a `Default` interface like [this one](https://github.com/idris-lang/Idris-dev/blob/master/libs/effects/Effect/Default.idr#L7-L8).
 * Support for "Go to definition" in the IDE mode
 * Mixifx operators
+* `Eff`
