@@ -92,5 +92,5 @@ If you have a feature request, or a proposal, please describe it here (or make a
   + This requires quite big changes to underlying type theory, making it into something like [OTT](http://strictlypositive.org/ott.pdf).
 * Permit using the `default` keyword as an identifier, e.g. for the function name in a `Default` interface like [this one](https://github.com/idris-lang/Idris-dev/blob/master/libs/effects/Effect/Default.idr#L7-L8).
 * Support for "Go to definition" in the IDE mode
-* Mixifx operators
+* Mixfix operators
 * `Eff`
